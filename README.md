@@ -116,7 +116,7 @@ I enjoy turning ideas into usable applications, experimenting with frontend arch
 ## ✦ Recent Open-Source Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#1](https://github.com/fudailwasif/Fudail-Portfolio/pull/1) in [fudailwasif/Fudail-Portfolio](https://github.com/fudailwasif/Fudail-Portfolio)
+1. 🎉 Merged PR [#1](https://github.com/fudailwasif/Fudail-Portfolio/pull/1) in [fudailwasif/Fudail-Portfolio](https://github.com/fudailwasif/Fudail-Portfolio)
 <!--END_SECTION:activity-->
 
 <sub>This section updates after the optional GitHub Actions workflow runs. It tracks supported public events such as issues, pull requests, comments, and releases—not ordinary pushes.</sub>
